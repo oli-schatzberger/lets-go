@@ -1,0 +1,1 @@
+Bildquellen: Sentinel-2 cloudless 2020 von EOX IT Services GmbH (enthält modifizierte Copernicus-Sentinel-Daten 2020), CC BY-NC-SA 4.0. Ortofoto AGEA 2023, Regione Lazio. Wolken und Nachtlichter: NASA / Solar System Scope, CC BY 4.0. Schriften: Archivo Narrow, UnifrakturCook (OFL).
